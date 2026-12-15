@@ -1,0 +1,14 @@
+ActionBar { background-color: #1a5276; color: #ffffff; }
+.buscador { margin: 8; padding: 10; border-width: 1; border-color: #aab7b8; border-radius: 8; }
+.fila { padding: 12; align-items: center; justify-content: space-between; }
+.datos { flex-grow: 1; }
+.titulo { font-size: 17; font-weight: bold; }
+.subtitulo { font-size: 13; color: #707b7c; }
+.icono { font-size: 24; padding: 10; }
+.campo { margin: 4 0; padding: 10; border-width: 1; border-color: #aab7b8; border-radius: 8; }
+.error { color: #c0392b; font-size: 13; }
+.boton { margin-top: 12; background-color: #1a5276; color: #ffffff; border-radius: 8; }
+.estrella { font-size: 56; horizontal-align: center; margin: 16; color: #b7950b; }
+.ayuda { font-size: 12; color: #707b7c; text-align: center; }
+.pagina { padding: 12; }
+.seccion { font-size: 18; font-weight: bold; margin-top: 16; }
